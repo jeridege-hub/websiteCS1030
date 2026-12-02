@@ -1,0 +1,49 @@
+/*
+  white: #FFFFFF
+  green: #607E64
+  lavender: #80637B
+*/
+
+h1, h2, h3 {
+  color: #607E64;
+}
+
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border: #80637B double 8px;
+  padding: 6px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+a {
+  color: #607E64;
+  font: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #80637B;
+}
+
+p.text_content {
+  background-color: #607E64;
+  color: #FFFFFF;
+  width: 400px;
+  padding: 20px;
+  border: #80637B groove 8px;
+  margin: 20px;
+}
+
+div {
+  background-color: #607E64;
+  width: 646px;
+  padding: 20px;
+  border: #80637B dashed 8px;
+  margin: 80px;
+}
