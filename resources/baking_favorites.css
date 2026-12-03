@@ -1,0 +1,56 @@
+/*
+	Dark pink: #BF506E
+	Maroon: #73193A
+*/
+
+h1 {
+	color: #BF506E;
+	text-align: center;
+}
+
+h2 {
+	color: #BF506E;
+	text-align: center;
+}
+
+p {
+	text-align: center;
+	font-size: 1.2em;
+}
+th, td {
+	border: #73193A solid 3px;
+	padding: 10px;
+}
+table {
+	border-collapse: collapse;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+	width: 700px;
+	height: 200px;
+	font-size: 1.25em;
+}
+
+img.donuts {
+	padding: 10px;
+	width: 15%;
+	height: auto;
+}
+
+img.cake {
+	padding: 10px;
+	width: 15%;
+	height: auto;
+}
+
+li {
+	font-size: 1.2em;
+}
+
+ul.list {
+	text-align: center;
+	list-style-position: inside;
+}
+
+
+
